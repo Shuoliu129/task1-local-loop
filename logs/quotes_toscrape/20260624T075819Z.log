@@ -1,0 +1,15 @@
+=== run quotes_toscrape @ 2026-06-24T07:58:19.868544+00:00 ===
+scraper=/Users/fofo/pythonprojects/6_23_develop_skill/task1-local-loop/scrapers/quotes_toscrape.py
+cwd=/Users/fofo/pythonprojects/6_23_develop_skill/task1-local-loop
+
+--- stdout ---
+[INFO] target=https://quotes.toscrape.com/
+[INFO] proxy_enabled=True proxy={'http': 'http://127.0.0.1:9999', 'https': 'http://127.0.0.1:9999'}
+
+--- stderr ---
+/Users/fofo/.pyenv/versions/3.12.12/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.4.3)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+[ERROR] type=PROXY_ERROR detail=HTTPSConnectionPool(host='quotes.toscrape.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9999): Failed to establish a new connection: [Errno 61] Connection refused")))
+
+--- exit_code ---
+1

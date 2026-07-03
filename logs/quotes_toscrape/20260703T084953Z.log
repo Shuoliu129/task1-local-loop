@@ -1,0 +1,19 @@
+=== run quotes_toscrape @ 2026-07-03T08:49:53.177223+00:00 ===
+scraper=/Users/fofo/pythonprojects/6_23_develop_skill/task1-local-loop/scrapers/quotes_toscrape.py
+cwd=/Users/fofo/pythonprojects/6_23_develop_skill/task1-local-loop
+
+--- stdout ---
+[INFO] target=https://quotes.toscrape.com/
+[INFO] proxy_enabled=False proxy=None
+[INFO] fetched_quotes=10
+[INFO] sample_1='“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”'
+[INFO] sample_2='“It is our choices, Harry, that show what we truly are, far more than our abilities.”'
+[INFO] sample_3='“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.”'
+[SUCCESS] scrape completed
+
+--- stderr ---
+/Users/fofo/.pyenv/versions/3.12.12/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.4.3)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+
+--- exit_code ---
+0
